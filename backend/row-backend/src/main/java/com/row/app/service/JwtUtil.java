@@ -1,4 +1,4 @@
-package com.hackathon.app.service;
+package com.row.app.service;
 
 public class JwtUtil {
 }

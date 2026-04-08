@@ -1,4 +1,4 @@
-package com.hackathon.app.exceptions;
+package com.row.app.exceptions;
 
 public class GlobalExceptionHandler {
 }

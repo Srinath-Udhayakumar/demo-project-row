@@ -1,4 +1,4 @@
-package com.hackathon.app.config;
+package com.row.app.config;
 
 public class SecurityConfig {
 }

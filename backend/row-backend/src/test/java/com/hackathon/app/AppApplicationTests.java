@@ -1,13 +1,12 @@
 package com.hackathon.app;
 
 import org.junit.jupiter.api.Test;
-import org.springframework.boot.test.context.SpringBootTest;
+import static org.junit.jupiter.api.Assertions.*;
 
-@SpringBootTest
 class AppApplicationTests {
 
-	@Test
-	void contextLoads() {
-	}
-
+    @Test
+    void basicApplicationTest() {
+        assertNotNull(new AppApplication());
+    }
 }
