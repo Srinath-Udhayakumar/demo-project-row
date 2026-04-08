@@ -2,7 +2,7 @@ spring:
   application:
     name: app
   datasource:
-    url: jdbc:postgresql://localhost:5432/hackathon_db
+    url: jdbc:postgresql://localhost:5432/demo_rowApp_db
     username: postgres
     password: 231429
 
